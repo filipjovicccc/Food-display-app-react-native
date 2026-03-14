@@ -5,7 +5,7 @@ import { FlatList } from "react-native";
 function CategoriesScreens({ navigation }) {
   function renderCategoryItem(itemData) {
     function pressHandler() {
-      navigation.navigate("MealsOverview", {
+      navigation.push("MealsOverview", {
         categoryId: itemData.item.id,
       });
     }
